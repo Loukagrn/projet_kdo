@@ -1,5 +1,5 @@
 // Colle ta clé Web3Forms entre les guillemets :
-const CLE = "COLLE_TA_CLE_ICI";
+const CLE = "c2cae7ae-7d3f-4f6a-93dc-0a1c08c13934";
 
 // Envoie un e-mail à chaque ouverture du lien. Seule l'heure est envoyée.
 // Ouvre une fois le lien avec ?moi à la fin pour que ton appareil ne compte plus.
